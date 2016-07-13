@@ -1,3 +1,4 @@
+
 import java.util.Scanner;
 
   class Solution
@@ -16,7 +17,9 @@ import java.util.Scanner;
   }
 
 }
- toCharArray() is used to make the string to array
+ 
+
+toCharArray() is used to make the string to array
  charAt() is used for string to represent the array 
 for example :
   charAt(0): represent the first char of the string
